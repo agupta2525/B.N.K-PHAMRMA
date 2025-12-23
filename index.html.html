@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BNK Pharma</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ICON LIBRARY -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI, Arial;
+  background:#f5fbff;
+  color:#222;
+}
+h2{color:#0f8a7a}
+.section{padding:50px 40px}
+.grid{display:grid;gap:25px}
+.card{
+  background:#fff;
+  border-radius:16px;
+  padding:25px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  transition:.3s;
+}
+.card:hover{transform:translateY(-4px)}
+.icon{
+  font-size:36px;
+  color:#0f8a7a;
+  margin-bottom:10px;
+}
+
+/* HEADER */
+.header{
+  background:#0f8a7a;
+  color:#fff;
+  padding:14px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.brand{
+  font-size:24px;
+  font-weight:800;
+}
+.top-info i{margin-right:6px}
+
+/* DISCOUNT BAR */
+.discount{
+  background:#e6f7f5;
+  text-align:center;
+  padding:14px;
+  font-weight:600;
+}
+
+/* SERVICES */
+.services{
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+/* CATEGORY */
+.category{
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+}
+.category .card{
+  text-align:center;
+  padding:30px 15px;
+}
+.category i{
+  font-size:32px;
+  margin-bottom:10px;
+  color:#1e88e5;
+}
+
+/* LAB */
+.lab{
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .section{padding:30px 20px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="brand"><i class="fa-solid fa-prescription-bottle-medical"></i> BNK Pharma</div>
+  <div class="top-info">
+    <i class="fa-solid fa-location-dot"></i> Indranagar, Lucknow &nbsp;
+    <i class="fa-solid fa-phone"></i> 6393845643
+  </div>
+</div>
+
+<!-- DISCOUNT -->
+<div class="discount">
+  🎉 Flat <b>5–10% OFF</b> on Orders Above ₹300 &nbsp; 🚚 Free Home Delivery
+</div>
+
+<!-- SERVICES -->
+<div class="section">
+  <h2>Our Services</h2>
+  <div class="grid services">
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-pills"></i></div>
+      <b>Online Medicines</b>
+    </div>
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-file-medical"></i></div>
+      <b>Upload Prescription</b>
+    </div>
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-vial"></i></div>
+      <b>Lab Tests at Home</b>
+    </div>
+    <div class="card">
+      <div class="icon"><i class="fa-solid fa-stethoscope"></i></div>
+      <b>Health Devices</b>
+    </div>
+  </div>
+</div>
+
+<!-- CATEGORY -->
+<div class="section">
+  <h2>Shop by Category</h2>
+  <div class="grid category">
+    <div class="card"><i class="fa-solid fa-capsules"></i><br>Medicines</div>
+    <div class="card"><i class="fa-solid fa-flask"></i><br>Lab Tests</div>
+    <div class="card"><i class="fa-solid fa-heart-pulse"></i><br>Wellness</div>
+    <div class="card"><i class="fa-solid fa-soap"></i><br>Personal Care</div>
+    <div class="card"><i class="fa-solid fa-baby"></i><br>Baby Care</div>
+    <div class="card"><i class="fa-solid fa-person-cane"></i><br>Elder Care</div>
+    <div class="card"><i class="fa-solid fa-syringe"></i><br>Diabetes Care</div>
+    <div class="card"><i class="fa-solid fa-heart"></i><br>Heart Care</div>
+  </div>
+</div>
+
+<!-- LAB TESTS -->
+<div class="section">
+  <h2>Popular Lab Tests</h2>
+  <div class="grid lab">
+    <div class="card"><i class="fa-solid fa-droplet"></i> CBC Test</div>
+    <div class="card"><i class="fa-solid fa-dna"></i> Thyroid Profile</div>
+    <div class="card"><i class="fa-solid fa-syringe"></i> Diabetes (HbA1c)</div>
+    <div class="card"><i class="fa-solid fa-sun"></i> Vitamin D Test</div>
+  </div>
+</div>
+
+</body>
+</html>
